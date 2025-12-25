@@ -6,36 +6,6 @@
 XXX: I have finished XXX%. Currently I am working on Chapter XXX.
 :::
 
-::::: my-resource
-::: my-resource-header
-Bayesian Rules! Book Resources
-:::
-
-::: my-resource-container
--   R (https://www.r-project.org/)
--   RStudio (https://rstudio.com/products/rstudio/download/) Next,
-    install the following packages within RStudio:\
--   Install the rstan package by carefully following the directions at
-    https://github.com/stan-dev/rstan/wiki/RStan-Getting-Started.
--   Finally, check out https://bayes-rules.github.io/. This website
-    contains more background information about the book as well as
-    supporting resources that will continue to grow over time.
--   We are dedicated to providing an inclusive and accessible Bayesian
-    resource. We are continuing to learn, and shared our current efforts
-    at https://www.datapedagogy.com/posts/202007-24a-bayes-open-access.
-    All the figures in the online version book are supported by
-    alternate text and should be able accessible to readers using a
-    screen-reader.
-:::
-:::::
-
-```{r}
-#| eval: false
-library(devtools)
-devtools::install_github("bbolker/glmmadmb")   
-
-install.packages(c("bayesrules", "tidyverse", "janitor", "rstanarm", "bayesplot", "tidybayes", "broom.mixed", "modelr", "e1071", "forcats"), dependencies = TRUE)
-```
 
 ::::: my-watch-out
 ::: my-watch-out-header

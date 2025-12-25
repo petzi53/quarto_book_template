@@ -4,22 +4,21 @@ project:
 
 
 book:
-  title: "Bayes Rules!"
+  title: "XXX Write your Title here"
   author: "Peter Baumgartner"
   date: last-modified
   date-format: YYYY-MM-DD HH:mm
   favicon: "img/favicon_io/apple-touch-icon.png"
-  site-url: https://pbaumgartner-bayes-rules.share.connect.posit.cloud/
-  repo-url: https://github.com/petzi53/bayes-rules
+  site-url: https://pbaumgartner-XXX.share.connect.posit.cloud/
+  repo-url: https://github.com/petzi53/XXX
   repo-branch: main
   repo-actions: [edit, issue, source]
   page-navigation: true
 
   chapters:
     - index.qmd
-    - part: "Bayesian Foundations"
-      chapters:
-        - 01-big-picture.qmd
+    - 001-chapter-templateXXX.qmd
+
 
 bibliography:
     - references.bib
@@ -58,9 +57,9 @@ knitr:
 editor: source
 
 execute:
-#    freeze: auto
-# for test purpose / cleaning up
-    cache: false
+    freeze: auto
+### for test purpose / cleaning up
+#    cache: false
 
 lightbox: true
 

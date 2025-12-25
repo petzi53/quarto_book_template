@@ -1,4 +1,4 @@
-# The Big (Bayesian) Picture {#sec-chap01}
+# Chapter Template {#sec-chapXXX}
 
 
 ```{r}
@@ -7,14 +7,12 @@
 #| include: false
 
 base::source(file = "R/helper.R")
-# ggplot2::theme_set(ggplot2::theme_bw())
-# options(show.signif.stars = FALSE)
 
 ```
 
 
 
-::::: {#obj-chap00}
+::::: {#obj-chapXXX}
 :::: {.my-objectives}
 ::: {.my-objectives-header}
 Chapter section list
