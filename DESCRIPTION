@@ -7,9 +7,9 @@ Authors@R:
 Description: GitHub Template for my Notes During Book Reading
 License: MIT + file LICENSE
 Encoding: UTF-8
+Language: en-US
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
-Language: en-US
 Suggests:
     usethis,
     attachment
