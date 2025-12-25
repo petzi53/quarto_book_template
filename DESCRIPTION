@@ -13,3 +13,5 @@ RoxygenNote: 7.3.3
 Suggests:
     usethis,
     attachment
+URL: https://github.com/petzi53/quarto_book_template
+BugReports: https://github.com/petzi53/quarto_book_template/issues
