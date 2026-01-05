@@ -1,5 +1,9 @@
 # Preface {.unnumbered}
 
+This Quarto book collects my personal notes, trials and exercises of
+XXX[BOOK NAME](URL) by XXX: NAME OF AUTHOR \[CITATION\].
+
+
 ::: {.callout-note style="color: blue;"}
 #### This is work in progress
 
@@ -30,9 +34,6 @@ course my own responsibility.
 :::::
 
 ## Content and Goals of this Book {.unnumbered}
-
-This Quarto book collects my personal notes, trials and exercises of
-XXX[BOOK NAME](URL) by XXX: NAME OF AUTHOR \[CITATION\].
 
 XXX: DESCRIPTION OF THE BOOK AND WHY IT IS WORTH FOR A QUARTO BOOK
 
